@@ -31,7 +31,7 @@ except Exception:
     ZoneInfo = None
 
 # ========= CONFIG =========
-HEADLESS        = False   # True = mais rá (sem UI)
+HEADLESS        = True   # True = mais rá (sem UI)
 SLOWMO          = 0     # ms entre ações
 TIMEOUT_MS      = 180000  # 180s: tempo padrão de ações
 NAV_RETRIES     = 4       # tentativas de navegação (goto)
